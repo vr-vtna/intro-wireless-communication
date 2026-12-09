@@ -1,0 +1,35 @@
+name: Publish visual galleries
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-visuals.yml'
+      - 'scripts/generate_visuals.py'
+      - 'src/**'
+      - '**/*.ipynb'
+permissions:
+  contents: write
+concurrency:
+  group: publish-visuals
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e ".[dev]"
+      - run: pytest
+      - run: python scripts/generate_visuals.py
+      - run: python scripts/update_galleries.py
+      - name: Commit generated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- */visuals/ */README.md README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish generated notebook visual galleries"
+          git push origin HEAD:main
