@@ -1,3 +1,6 @@
 # Module 3 — Channel Capacity
 
-Planned coverage: AWGN capacity, ergodic fading capacity, outage capacity, and water-filling power allocation. Figures and notebooks will be added in Phase 2.
+- [Ergodic and outage capacity](01_ergodic_and_outage_capacity.ipynb)
+- [Water-filling power allocation](02_water_filling.ipynb)
+
+Static figure exports are pending.
