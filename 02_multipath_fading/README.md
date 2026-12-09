@@ -1,3 +1,7 @@
 # Module 2 — Multipath and Fading
 
-Planned coverage: Rayleigh and Ricean fading, Doppler spectrum, coherence time, power delay profile, level-crossing rate, and average fade duration. Figures and notebooks will be added in Phase 2.
+- [Rayleigh and Ricean envelopes](01_rayleigh_vs_ricean.ipynb)
+- [Doppler and coherence time](02_doppler_coherence_time.ipynb)
+- [Power delay profile and coherence bandwidth](03_delay_spread_coherence_bandwidth.ipynb)
+
+Static figure exports are pending.
