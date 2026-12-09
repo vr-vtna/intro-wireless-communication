@@ -65,4 +65,7 @@ Independent educational companion inspired by Andrea Goldsmith's *Wireless Commu
 ### [07 nr physical layer](07_nr_physical_layer/README.md)
 ![01_numerology_01](07_nr_physical_layer/visuals/01_numerology_01.png)
 
+### [08 coding link adaptation](08_coding_link_adaptation/README.md)
+![01_ldpc_principles_01](08_coding_link_adaptation/visuals/01_ldpc_principles_01.png)
+
 <!-- END GENERATED GALLERY -->
