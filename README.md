@@ -1,80 +1,46 @@
 # Goldsmith Wireless Visuals
 
-An open-source, visual-first Python companion for learning foundational wireless communications concepts through reproducible simulations, Jupyter notebooks, and high-resolution figures.
+Visual-first Python companion to foundational wireless communications for ECE students and educators.
 
-The project is intended for undergraduate and postgraduate Electronics and Communication Engineering (ECE) students, educators, and learners preparing for university examinations and competitive examinations such as GATE and IES.
+[![CI](https://github.com/vr-vtna/intro-wireless-communication/actions/workflows/ci.yml/badge.svg)](https://github.com/vr-vtna/intro-wireless-communication/actions/workflows/ci.yml)
 
-## Project goals
+## Explore the curriculum
 
-- Connect analytical wireless-communications models to observable physical behavior.
-- Provide reusable, tested Python simulation functions.
-- Make visual results browsable directly on GitHub.
-- Support interactive experimentation in Google Colab.
-- Keep the core computational stack lightweight and CPU-friendly.
-- Map key topics to common Indian ECE curricula.
+| Module | Topics | Notebooks |
+|---|---|---:|
+| [Path loss and shadowing](01_path_loss_shadowing/) | Two-ray propagation, outage | 2 |
+| [Multipath and fading](02_multipath_fading/) | Rayleigh/Ricean, Doppler, delay spread | 3 |
+| [Channel capacity](03_channel_capacity/) | Ergodic/outage capacity, water-filling | 2 |
+| [Modulation and BER](04_modulation_ber/) | BPSK, QPSK, 16-QAM, 64-QAM | 1 |
+| [Diversity and MIMO](05_diversity_mimo/) | SC, MRC, Alamouti, spatial multiplexing | 2 |
+| [OFDM](06_ofdm/) | Orthogonality, cyclic prefix | 2 |
 
-## Curriculum roadmap
-
-| Module | Textbook alignment | Topics |
-|---|---|---|
-| 1 | Chapter 2 | Path loss, two-ray propagation, shadowing, outage |
-| 2 | Chapter 3 | Multipath, Rayleigh/Ricean fading, Doppler, coherence |
-| 3 | Chapter 4 | AWGN/fading capacity, outage capacity, water-filling |
-| 4 | Chapters 5–6 | Digital modulation, constellations, BER |
-| 5 | Chapters 7 and 10 | Diversity combining, STBC, MIMO capacity |
-| 6 | Chapter 12 | OFDM orthogonality, cyclic prefix, multipath |
-
-The expanded curriculum targets 12 focused notebooks. The exact notebook inventory will be tracked in the project roadmap.
-
-## Repository status
-
-**Current phase:** Foundation
-
-The initial repository scaffold and engineering conventions are being established. Simulation modules and notebooks will be added incrementally, with tests and documentation accompanying each implementation.
-
-## Planned structure
-
-```text
-.
-├── .github/workflows/ci.yml
-├── docs/
-│   ├── indian_ece_syllabus_map.md
-│   ├── notation_and_conventions.md
-│   ├── PRD.md
-│   └── ROADMAP.md
-├── scripts/
-│   └── generate_visuals.py
-├── src/wireless_sim/
-├── tests/
-├── 01_path_loss_shadowing/
-├── 02_multipath_fading/
-├── 03_channel_capacity/
-├── 04_modulation_ber/
-├── 05_diversity_mimo/
-└── 06_ofdm/
-```
+Browse each module for notebooks, PNG previews and SVG figures. Colab links are provided in notebooks.
 
 ## Quick start
 
-The installable package and runnable notebooks are being developed. Setup instructions will be added with the first executable simulation module.
+    git clone https://github.com/vr-vtna/intro-wireless-communication.git
+    cd intro-wireless-communication
+    python -m pip install -e ".[dev]"
+    jupyter lab
 
-## Reproducibility
+Run tests with pytest and regenerate figures with python scripts/generate_visuals.py.
 
-Simulation APIs will use explicit NumPy random generators. Notebook examples will define a fixed seed (`SEED = 42`) and document normalization assumptions so results can be reproduced and compared.
+## Documentation
 
-## Technical scope
+- [Mathematical conventions](docs/notation_and_conventions.md)
+- [Indian ECE topic map](docs/indian_ece_syllabus_map.md)
+- [Validation](docs/validation.md)
+- [Release checklist](docs/release_checklist.md)
+- [Contributing](CONTRIBUTING.md)
 
-The planned core stack is NumPy, SciPy, Matplotlib, and Jupyter. The project targets standard CPU environments and free Google Colab runtimes; GPU-specific dependencies are out of scope for the MVP.
+## Status
 
-## Legal and academic attribution
+Release candidate: 12 notebooks and 13 figure pairs published. Automated notebook execution and unit tests have passed. Independent Colab smoke testing, runtime acceptance and educator review remain open.
 
-This is an independent educational project inspired by concepts discussed in Andrea Goldsmith's *Wireless Communications*. It is not affiliated with or endorsed by the author or Cambridge University Press.
+## Attribution and license
 
-This repository will not reproduce copyrighted textbook text, problem sets, official solutions, or textbook figures. All explanations, code, and visualizations are original educational material. Textbook references identify conceptual alignment only.
-
-## License
-
-This project is intended to be released under the MIT License. See `LICENSE` once the license file is added.
+Independent educational companion inspired by Andrea Goldsmith's *Wireless Communications* (Cambridge University Press). Not affiliated with or endorsed by the author or publisher. Original simulations and explanations; no reproduced textbook figures or official solutions. [MIT License](LICENSE).
 
 <!-- BEGIN GENERATED GALLERY -->
 ## Visual gallery
