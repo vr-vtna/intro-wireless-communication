@@ -1,3 +1,6 @@
 # Module 5 — Diversity and MIMO
 
-Planned coverage: selection combining, maximal-ratio combining, Alamouti 2x1 STBC, and spatial-multiplexing capacity. Figures and notebooks will be added in Phase 3.
+- [Selection and maximal ratio combining](01_selection_and_mrc.ipynb)
+- [Alamouti STBC and MIMO capacity](02_alamouti_and_mimo_capacity.ipynb)
+
+Static figure exports are pending.
