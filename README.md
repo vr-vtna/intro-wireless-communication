@@ -62,4 +62,7 @@ Independent educational companion inspired by Andrea Goldsmith's *Wireless Commu
 ### [06 ofdm](06_ofdm/README.md)
 ![01_subcarrier_orthogonality_01](06_ofdm/visuals/01_subcarrier_orthogonality_01.png)
 
+### [07 nr physical layer](07_nr_physical_layer/README.md)
+![01_numerology_01](07_nr_physical_layer/visuals/01_numerology_01.png)
+
 <!-- END GENERATED GALLERY -->
