@@ -1,14 +1,15 @@
 # Release checklist
 
 - [x] Twelve curriculum notebooks committed.
-- [x] Unit tests and automated notebook execution passed.
-- [x] Thirteen PNG/SVG figure pairs published.
-- [x] Root and chapter galleries published.
-- [x] Full MIT license text included.
-- [ ] Audit simulation-only runtime against 15-second target on documented hardware.
+- [x] Unit tests, scientific regression tests and automated notebook execution passed.
+- [x] Thirteen PNG/SVG figure pairs and galleries published.
+- [x] Full MIT license included.
+- [x] All twelve notebooks passed the configured 15-second benchmark on GitHub-hosted CPU hardware.
+- [x] First-edition Goldsmith chapter mapping verified against publisher contents.
+- [x] GATE 2026 EC topic overlap checked against official syllabus.
 - [ ] Independently smoke-test every notebook in Google Colab.
-- [ ] Verify textbook chapter numbering and named Indian university/exam syllabus versions.
+- [ ] Verify named university and IES syllabus versions if claiming alignment.
 - [ ] Obtain student/faculty peer review.
 - [ ] Resolve findings and tag v1.0.
 
-The existing timing artifact includes kernel startup and export; it is not evidence of simulation-only performance. No v1.0 release is claimed until outstanding acceptance checks are resolved.
+See performance.md and scientific_audit.md for scope and limitations.

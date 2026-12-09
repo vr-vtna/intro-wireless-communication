@@ -1,15 +1,29 @@
-# Indian ECE syllabus cross-reference
+# Academic cross-reference
 
-This initial topic map does not claim exact alignment to every university syllabus. Institutions and examination notifications may use different unit names and coverage.
+## Goldsmith, first edition (2005)
 
-| Common topic | Module | Planned coverage |
+Chapter numbering verified against the [publisher's contents](https://assets.cambridge.org/97805218/37163/frontmatter/9780521837163_frontmatter.pdf). This mapping does not claim alignment with the second edition.
+
+| Module | Chapter | Notebook topics |
 |---|---|---|
-| Radio-wave propagation and path loss | 1 | Free-space, two-ray, breakpoint, shadowing |
-| Wireless channel characteristics | 2 | Multipath, fading distributions, Doppler, coherence |
-| Information theory and channel capacity | 3 | Shannon capacity, fading capacity, outage, water-filling |
-| Digital communication systems | 4 | Constellations, AWGN, BER |
-| Diversity techniques | 5 | Selection combining, MRC, diversity order |
-| MIMO communication | 5 | Alamouti STBC, spatial multiplexing, capacity |
-| Multicarrier communication | 6 | OFDM subcarriers, cyclic prefix, multipath |
+| 1 | 2 | Two-ray propagation; shadowing and outage |
+| 2 | 3 | Envelope statistics; Doppler; delay spread |
+| 3 | 4 | Fading capacity; power allocation |
+| 4 | 5–6 | Constellations; error probability |
+| 5 | 7, 10 | Receive diversity; space-time coding; MIMO |
+| 6 | 12 | Orthogonal subcarriers; cyclic prefix |
 
-A future revision should map topics to specific syllabus versions and examination years.
+## GATE 2026 EC
+
+Source: [official IIT Guwahati EC syllabus](https://gate2026.iitg.ac.in/doc/GATE2026_Syllabus/EC_2026_Syllabus.pdf), sections 1, 2, 7 and 8.
+
+| Module | Explicit syllabus overlap | Extension beyond explicitly named topics |
+|---|---|---|
+| 1 | Reflection, probability distributions | Two-ray link budgets, shadowing outage |
+| 2 | Correlation, PSD, probability | Wireless fading and coherence metrics |
+| 3 | Channel capacity theorem | Fading outage and water-filling |
+| 4 | PSK, QAM, ML detection, SNR, BER | Fading-specific performance |
+| 5 | Linear algebra, SNR, BER | SC, MRC, Alamouti and MIMO |
+| 6 | DFT, convolution, ISI | OFDM and cyclic prefix |
+
+This is a supplementary resource, not a complete GATE preparation course. IES and individual university syllabus versions have not been independently verified.
