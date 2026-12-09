@@ -1,3 +1,6 @@
-# Module 6 — Multicarrier and OFDM
+# Module 6 — OFDM
 
-Planned coverage: OFDM subcarrier orthogonality, cyclic prefix, multipath delay spread, and BER comparison. Figures and notebooks will be added in Phase 3.
+- [Subcarrier orthogonality](01_subcarrier_orthogonality.ipynb)
+- [Cyclic prefix and multipath BER](02_cyclic_prefix_multipath.ipynb)
+
+Static figure exports are pending.
