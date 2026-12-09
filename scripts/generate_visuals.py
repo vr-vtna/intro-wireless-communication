@@ -43,8 +43,8 @@ def main():
         timings[str(path.relative_to(ROOT))] = round(time.perf_counter()-start, 3)
         print(path.name, timings[str(path.relative_to(ROOT))], "seconds", flush=True)
     (ROOT / "notebook_timings.json").write_text(json.dumps(timings, indent=2)+"\n")
-    if len(timings) != 12:
-        raise RuntimeError(f"Expected 12 notebooks, found {len(timings)}")
+    if len(timings) != 15:
+        raise RuntimeError(f"Expected 15 notebooks, found {len(timings)}")
 
 if __name__ == "__main__":
     main()
