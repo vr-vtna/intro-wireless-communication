@@ -34,7 +34,7 @@ def main():
               "python": platform.python_version(), "limit_seconds": 15,
               "seconds": results}
     (ROOT / "benchmark.json").write_text(json.dumps(report, indent=2)+"\n")
-    if len(results) != 15 or any(v >= 15 for v in results.values()):
+    if len(results) != 18 or any(v >= 15 for v in results.values()):
         raise SystemExit("Notebook count or runtime acceptance failed")
 
 if __name__ == "__main__":
