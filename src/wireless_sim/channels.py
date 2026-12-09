@@ -17,9 +17,11 @@ def two_ray_received_power(distance_m: NDArray[np.float64] | float, tx_power_w: 
     if np.any(d <= 0) or min(tx_power_w, tx_height_m, rx_height_m, frequency_hz) <= 0:
         raise ValueError("distance, power, heights, and frequency must be positive")
     wavelength = 299_792_458.0 / frequency_hz
-    direct = np.sqrt(tx_power_w) * np.exp(-2j*np.pi*d/wavelength) / d
+    direct_length = np.hypot(d, tx_height_m - rx_height_m)
+    direct = np.sqrt(tx_power_w) / direct_length
     r = np.sqrt(d**2 + (tx_height_m + rx_height_m)**2)
-    reflected = -np.sqrt(tx_power_w) * np.exp(-2j*np.pi*r/wavelength) / r
+    delta = 4 * tx_height_m * rx_height_m / (r + direct_length)
+    reflected = -np.sqrt(tx_power_w) * np.exp(-2j*np.pi*delta/wavelength) / r
     return (wavelength/(4*np.pi))**2 * np.abs(direct + reflected)**2
 
 def lognormal_shadowing_db(sigma_db: float, size: int | tuple[int, ...], rng: np.random.Generator) -> NDArray[np.float64]:
@@ -44,3 +46,16 @@ def ricean_fading(size: int | tuple[int, ...], rng: np.random.Generator, k_facto
     specular = np.sqrt(average_power*k/(k+1.0))
     diffuse = np.sqrt(diffuse_power/2.0)*(rng.standard_normal(size)+1j*rng.standard_normal(size))
     return specular + diffuse
+
+def two_ray_breakpoint_m(tx_height_m: float, rx_height_m: float, frequency_hz: float) -> float:
+    """Intersection of Friis and far-distance two-ray power asymptotes."""
+    if min(tx_height_m, rx_height_m, frequency_hz) <= 0:
+        raise ValueError("heights and frequency must be positive")
+    return 4 * np.pi * tx_height_m * rx_height_m * frequency_hz / 299_792_458.0
+
+def shadowing_outage_probability(fade_margin_db, sigma_db: float):
+    """Probability that Gaussian received-power offset falls below minus margin."""
+    from scipy.special import ndtr
+    if sigma_db <= 0:
+        raise ValueError("sigma_db must be positive")
+    return ndtr(-np.asarray(fade_margin_db, dtype=float) / sigma_db)
