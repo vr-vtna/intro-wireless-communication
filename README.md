@@ -75,3 +75,25 @@ This repository will not reproduce copyrighted textbook text, problem sets, offi
 ## License
 
 This project is intended to be released under the MIT License. See `LICENSE` once the license file is added.
+
+<!-- BEGIN GENERATED GALLERY -->
+## Visual gallery
+### [01 path loss shadowing](01_path_loss_shadowing/README.md)
+![01_two_ray_and_breakpoint_01](01_path_loss_shadowing/visuals/01_two_ray_and_breakpoint_01.png)
+
+### [02 multipath fading](02_multipath_fading/README.md)
+![01_rayleigh_vs_ricean_01](02_multipath_fading/visuals/01_rayleigh_vs_ricean_01.png)
+
+### [03 channel capacity](03_channel_capacity/README.md)
+![01_ergodic_and_outage_capacity_01](03_channel_capacity/visuals/01_ergodic_and_outage_capacity_01.png)
+
+### [04 modulation ber](04_modulation_ber/README.md)
+![01_constellations_and_ber_01](04_modulation_ber/visuals/01_constellations_and_ber_01.png)
+
+### [05 diversity mimo](05_diversity_mimo/README.md)
+![01_selection_and_mrc_01](05_diversity_mimo/visuals/01_selection_and_mrc_01.png)
+
+### [06 ofdm](06_ofdm/README.md)
+![01_subcarrier_orthogonality_01](06_ofdm/visuals/01_subcarrier_orthogonality_01.png)
+
+<!-- END GENERATED GALLERY -->
